@@ -1,0 +1,106 @@
+{
+  "persona": {
+    "formula-essential": "voices/persona-formula-essential.mp3",
+    "example-0-formula": "voices/persona-example-0-formula.mp3",
+    "example-0-filled": "voices/persona-example-0-filled.mp3",
+    "example-1-formula": "voices/persona-example-1-formula.mp3",
+    "example-1-filled": "voices/persona-example-1-filled.mp3",
+    "example-2-formula": "voices/persona-example-2-formula.mp3",
+    "example-2-filled": "voices/persona-example-2-filled.mp3"
+  },
+  "recipe": {
+    "formula-essential": "voices/recipe-formula-essential.mp3",
+    "example-0-formula": "voices/recipe-example-0-formula.mp3",
+    "example-0-filled": "voices/recipe-example-0-filled.mp3",
+    "example-1-formula": "voices/recipe-example-1-formula.mp3",
+    "example-1-filled": "voices/recipe-example-1-filled.mp3",
+    "example-2-formula": "voices/recipe-example-2-formula.mp3",
+    "example-2-filled": "voices/recipe-example-2-filled.mp3"
+  },
+  "template": {
+    "formula-essential": "voices/template-formula-essential.mp3",
+    "example-0-formula": "voices/template-example-0-formula.mp3",
+    "example-0-filled": "voices/template-example-0-filled.mp3",
+    "example-1-formula": "voices/template-example-1-formula.mp3",
+    "example-1-filled": "voices/template-example-1-filled.mp3",
+    "example-2-formula": "voices/template-example-2-formula.mp3",
+    "example-2-filled": "voices/template-example-2-filled.mp3"
+  },
+  "question-refinement": {
+    "formula-essential": "voices/question-refinement-formula-essential.mp3",
+    "example-0-formula": "voices/question-refinement-example-0-formula.mp3",
+    "example-0-filled": "voices/question-refinement-example-0-filled.mp3",
+    "example-1-formula": "voices/question-refinement-example-1-formula.mp3",
+    "example-1-filled": "voices/question-refinement-example-1-filled.mp3",
+    "example-2-formula": "voices/question-refinement-example-2-formula.mp3",
+    "example-2-filled": "voices/question-refinement-example-2-filled.mp3"
+  },
+  "alternative-approaches": {
+    "formula-essential": "voices/alternative-approaches-formula-essential.mp3",
+    "example-0-formula": "voices/alternative-approaches-example-0-formula.mp3",
+    "example-0-filled": "voices/alternative-approaches-example-0-filled.mp3",
+    "example-1-formula": "voices/alternative-approaches-example-1-formula.mp3",
+    "example-1-filled": "voices/alternative-approaches-example-1-filled.mp3",
+    "example-2-formula": "voices/alternative-approaches-example-2-formula.mp3",
+    "example-2-filled": "voices/alternative-approaches-example-2-filled.mp3"
+  },
+  "cognitive-verifier": {
+    "formula-essential": "voices/cognitive-verifier-formula-essential.mp3",
+    "example-0-formula": "voices/cognitive-verifier-example-0-formula.mp3",
+    "example-0-filled": "voices/cognitive-verifier-example-0-filled.mp3",
+    "example-1-formula": "voices/cognitive-verifier-example-1-formula.mp3",
+    "example-1-filled": "voices/cognitive-verifier-example-1-filled.mp3",
+    "example-2-formula": "voices/cognitive-verifier-example-2-formula.mp3",
+    "example-2-filled": "voices/cognitive-verifier-example-2-filled.mp3"
+  },
+  "flipped-interaction": {
+    "formula-essential": "voices/flipped-interaction-formula-essential.mp3",
+    "example-0-formula": "voices/flipped-interaction-example-0-formula.mp3",
+    "example-0-filled": "voices/flipped-interaction-example-0-filled.mp3",
+    "example-1-formula": "voices/flipped-interaction-example-1-formula.mp3",
+    "example-1-filled": "voices/flipped-interaction-example-1-filled.mp3",
+    "example-2-formula": "voices/flipped-interaction-example-2-formula.mp3",
+    "example-2-filled": "voices/flipped-interaction-example-2-filled.mp3"
+  },
+  "game-play": {
+    "formula-essential": "voices/game-play-formula-essential.mp3",
+    "example-0-formula": "voices/game-play-example-0-formula.mp3",
+    "example-0-filled": "voices/game-play-example-0-filled.mp3",
+    "example-1-formula": "voices/game-play-example-1-formula.mp3",
+    "example-1-filled": "voices/game-play-example-1-filled.mp3",
+    "example-2-formula": "voices/game-play-example-2-formula.mp3",
+    "example-2-filled": "voices/game-play-example-2-filled.mp3"
+  },
+  "infinite-generation": {
+    "formula-essential": "voices/infinite-generation-formula-essential.mp3",
+    "example-0-formula": "voices/infinite-generation-example-0-formula.mp3",
+    "example-0-filled": "voices/infinite-generation-example-0-filled.mp3",
+    "example-1-formula": "voices/infinite-generation-example-1-formula.mp3",
+    "example-1-filled": "voices/infinite-generation-example-1-filled.mp3",
+    "example-2-formula": "voices/infinite-generation-example-2-formula.mp3",
+    "example-2-filled": "voices/infinite-generation-example-2-filled.mp3"
+  },
+  "fact-check-list": {
+    "formula-essential": "voices/fact-check-list-formula-essential.mp3",
+    "example-0-formula": "voices/fact-check-list-example-0-formula.mp3",
+    "example-0-filled": "voices/fact-check-list-example-0-filled.mp3",
+    "example-1-formula": "voices/fact-check-list-example-1-formula.mp3",
+    "example-1-filled": "voices/fact-check-list-example-1-filled.mp3",
+    "example-2-formula": "voices/fact-check-list-example-2-formula.mp3",
+    "example-2-filled": "voices/fact-check-list-example-2-filled.mp3"
+  },
+  "reflection": {
+    "formula-essential": "voices/reflection-formula-essential.mp3",
+    "example-0-formula": "voices/reflection-example-0-formula.mp3",
+    "example-0-filled": "voices/reflection-example-0-filled.mp3",
+    "example-1-formula": "voices/reflection-example-1-formula.mp3",
+    "example-1-filled": "voices/reflection-example-1-filled.mp3",
+    "example-2-formula": "voices/reflection-example-2-formula.mp3",
+    "example-2-filled": "voices/reflection-example-2-filled.mp3"
+  },
+  "feedback": {
+    "high": "voices/feedback-high.mp3",
+    "partial": "voices/feedback-partial.mp3",
+    "low": "voices/feedback-low.mp3"
+  }
+}

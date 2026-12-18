@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Aprende cuatro grupos de patrones de prompt paso a paso">
+  <title>Laboratorio de patrones de prompt</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div><p class="eyebrow">Laboratorio de estudio</p><h1>Patrones de prompt</h1></div>
+      <div class="top-actions">
+        <button id="themeToggle" class="icon-button" type="button" aria-label="Cambiar tema">☾</button>
+      </div>
+    </header>
+    <article class="study-card">
+      <section class="step" aria-labelledby="stepOneTitle">
+        <div class="step-heading"><span class="step-number">1</span><div><p class="step-label">Elige</p><h2 id="stepOneTitle">Grupo y patrón</h2></div></div>
+        <label for="groupSelect">Grupo</label><select id="groupSelect"></select>
+        <label for="patternSelect">Patrón</label><select id="patternSelect"></select>
+      </section>
+      <section class="step" aria-labelledby="stepTwoTitle">
+        <div class="step-heading"><span class="step-number">2</span><div><p class="step-label">Aprende</p><h2 id="stepTwoTitle">Ejemplo y riesgo</h2></div></div>
+        <div id="patternLesson"></div>
+      </section>
+      <section class="step" aria-labelledby="stepThreeTitle">
+        <div class="step-heading"><span class="step-number">3</span><div><p class="step-label">Practica</p><h2 id="stepThreeTitle">Completa tu prompt</h2></div></div>
+        <button id="loadExample" class="secondary-button" type="button">Probar ejemplo listo</button>
+        <label for="promptEditor">Tu prompt</label>
+        <textarea id="promptEditor" rows="8" placeholder="Escribe aquí tu propio prompt…"></textarea>
+        <button id="evaluatePrompt" class="primary-button" type="button">Evaluar mi prompt</button>
+        <div id="feedback" class="feedback" aria-live="polite"></div>
+        <div class="feedback-voice" aria-label="Controles de voz">
+          <button id="listenFeedback" class="secondary-button" type="button">Escuchar retroalimentación</button>
+          <button id="stopAudio" class="secondary-button" type="button">Detener</button>
+        </div>
+        <button id="downloadKit" class="download-button" type="button">Descargar mi prompt en .md</button>
+      </section>
+    </article>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="data/patterns.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

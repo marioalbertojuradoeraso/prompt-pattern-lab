@@ -1,0 +1,10 @@
+api_voz.txt
+api_voz_2.txt
+api_ElevenLabs.txt
+api_*.txt
+*.key
+*.secret
+*.pem
+*.p12
+.env
+.env.*
